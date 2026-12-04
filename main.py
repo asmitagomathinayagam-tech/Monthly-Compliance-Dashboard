@@ -51,7 +51,7 @@ df["Compliance %"] = df["Compliance %"].apply(clean_pct)
 df["Non Compliance %"] = df["Non Compliance %"].apply(clean_pct)
 df["Month_Date"] = pd.to_datetime(df["Month"], errors="coerce")
 
-# Sort Newest to Oldest (Jan 2026 -> Jan 2025)
+# Sort Newest to Oldest (Nov 2026 -> Jan 2026)
 df = df.sort_values("Month_Date", ascending=False)
 
 # ---------------------------------------------------
